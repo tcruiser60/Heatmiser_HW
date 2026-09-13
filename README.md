@@ -18,11 +18,12 @@ Note - PRT-HW only have on/off for water heating no temperature control, they al
 support Away mode.   
 
 * Turning Hot Water On or Off
-* Setting Away Mode On or Off, Note this will affect heating mode as well.
+* Setting Away Mode On or Off, Note this will affect heating mode on PRT-HW as well.
   
 
 
-Supported Heatmiser Thermostats are WiFi versions of  PRT-HW.
+Supported Heatmiser Thermostats are WiFi versions of TS PRT-HW.
+Heatmiser TS TM-1 Wifi is supported using heatmiser_wifi.py version 1.4  
 
 Note that non-WiFi thermostat versions (i.e. using RS-485 serial bus) 
 connected through an Heatmiser Ethernet HUB are supported by the
